@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>PhishExplain</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="title">
+        <div class="brand">PhishExplain</div>
+        <div id="status" class="pill">Loading…</div>
+      </div>
+
+      <div class="score">
+        <div class="score-label">Risk score</div>
+        <div id="scoreValue" class="score-value">—</div>
+        <div class="bar">
+          <div id="barFill" class="bar-fill"></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Why?</div>
+        <ul id="reasons" class="reasons"></ul>
+        <div id="noReasons" class="muted">No major red flags found.</div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Next steps</div>
+        <div class="muted">
+          If you’re unsure, don’t enter passwords. Check the domain carefully and navigate via a trusted bookmark.
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
