@@ -1,40 +1,40 @@
-<!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <link rel="stylesheet" href="popup.css" />
-    <title>PhishExplain</title>
-  </head>
-  <body>
-    <div class="wrap">
-      <div class="title">
-        <div class="brand">PhishExplain</div>
-        <div id="status" class="pill">Loading…</div>
-      </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishExplain</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>PhishExplain</h1>
+      <span id="statusBadge" class="status-badge">Loading...</span>
+    </header>
 
-      <div class="score">
-        <div class="score-label">Risk score</div>
-        <div id="scoreValue" class="score-value">—</div>
-        <div class="bar">
-          <div id="barFill" class="bar-fill"></div>
-        </div>
+    <section class="score-section">
+      <p class="label">Risk Score</p>
+      <h2 id="scoreValue">--</h2>
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
       </div>
+    </section>
 
-      <div class="section">
-        <div class="section-title">Why?</div>
-        <ul id="reasons" class="reasons"></ul>
-        <div id="noReasons" class="muted">No major red flags found.</div>
-      </div>
+    <section class="details-section">
+      <h3>Why was this score given?</h3>
+      <ul id="reasonsList"></ul>
+      <p id="emptyState" class="muted">No analysis available for this page yet.</p>
+    </section>
 
-      <div class="section">
-        <div class="section-title">Next steps</div>
-        <div class="muted">
-          If you’re unsure, don’t enter passwords. Check the domain carefully and navigate via a trusted bookmark.
-        </div>
-      </div>
-    </div>
+    <section class="details-section">
+      <h3>Guidance</h3>
+      <p class="muted">
+        If a page appears suspicious, avoid entering passwords or personal details until the site has been verified through a trusted source.
+      </p>
+    </section>
+  </div>
 
-    <script src="popup.js"></script>
-  </body>
+  <script src="popup.js"></script>
+</body>
 </html>

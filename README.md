@@ -1,12 +1,41 @@
-# COMP3000
+# PhishExplain
 
-Project Title -
-Explainable Anti-Phishing Browser Extension for Real-Time Website Authenticity Detection
+PhishExplain is an explainable browser extension designed to detect phishing indicators on webpages and provide users with clear, human-readable explanations of identified risks.
 
-Project Vision -
-My project will be about creating a browser extension that helps people spot fake / unsafe websites before they get tricked. A lot of phishing warnings just pop up without any explanation, which makes them easy to ignore. I want to change that by creating a tool that not only detects risky sites, but also clearly explains why they might be suspicious — things like a strange web address, missing security certificate, or a recently made domain.
+## Features
 
-The aim is to make online safety more understandable and therefore common knowledge for everyone. Instead of leaving users in the dark, this project will teach them what to look out for and help them feel more confident when browsing the web. It’s about making cybersecurity simple, transparent, and genuinely helpful.
+- Real-time webpage analysis
+- Explainable risk scoring
+- Detection of suspicious URL and form behaviour
+- Simple popup interface with user-friendly explanations
+- Local-only analysis for improved privacy
 
-Supervisor -
+## Technologies Used
+
+- JavaScript
+- HTML
+- CSS
+- Chrome Extension API (Manifest V3)
+
+## How to Install
+
+1. Download or clone this repository.
+2. Open Chrome or Edge.
+3. Go to `chrome://extensions` or `edge://extensions`.
+4. Enable **Developer Mode**.
+5. Click **Load unpacked**.
+6. Select the `PhishExplain` project folder.
+
+## How to Test
+
+You can test the extension using:
+- Normal websites such as Google or BBC
+- Controlled local test pages with insecure forms, suspicious URLs, or embedded iframes
+
+## Project Vision
+
+To create a browser extension that helps users recognise phishing websites by combining detection with clear explanations, improving both security awareness and trust in browser warnings.
+
+## Supervisor
+
 Hai-Van Dang
